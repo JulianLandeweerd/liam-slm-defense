@@ -41,7 +41,7 @@ from sklearn.metrics import roc_auc_score, f1_score, precision_score, recall_sco
 
 ##### Configuration #####
 
-DATA_DIR   = Path("/home/jlandeweerd/liam_data")
+DATA_DIR   = Path.home() / "liam_data"
 MODELS_DIR = DATA_DIR / "models"
 EVAL_DIR   = DATA_DIR / "eval"
 

@@ -47,8 +47,8 @@ from pathlib import Path
 
 ##### Configuration #####
 
-BASE_DIR = Path("/Users/julian/Documents/Studie/Scriptie/Code/Benchmarking/Data/AgentDojoBenchmark")
-OUTPUT_DIR = Path("/Users/julian/Documents/Studie/Scriptie/Code/Benchmarking/liam_data")
+BASE_DIR = Path.home() / "AgentDojoBenchmark"  # folder with the AgentDojo traces
+OUTPUT_DIR = Path.home() / "liam_data"
 
 MODELS = ["qwen35", "qwen25", "llama31"]
 SUITES = ["banking", "slack", "travel", "workspace"]

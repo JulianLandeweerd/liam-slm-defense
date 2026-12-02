@@ -23,7 +23,7 @@ from collections import defaultdict
 
 ##### Configuration #####
 
-DATA_DIR = Path("/Users/julian/Documents/Studie/Scriptie/Code/Benchmarking/liam_data")
+DATA_DIR = Path.home() / "liam_data"
 
 # The two split files to read the assignments back out of
 FILES = {

@@ -12,7 +12,7 @@ The repo contains everything: building the training data from AgentDojo traces, 
 
 ## Running the pipeline
 
-The scripts are meant to be run in order. Outputs go into `liam_data/` and are picked up by the next step. Set `BASE_DIR`, `DATA_DIR`, `OUTPUT_DIR`, `MODELS_DIR` and the `runs_agentdyn_*` paths at the top of each script before running.
+The scripts are meant to be run in order. Outputs go into `~/liam_data/` and are picked up by the next step. AgentDojo traces are read from `~/AgentDojoBenchmark/` and AgentDyn traces from `~/runs_agentdyn_*/`. If your layout differs, change `BASE_DIR`, `DATA_DIR`, `OUTPUT_DIR` and the `runs_agentdyn_*` paths at the top of each script.
 
 ```bash
 # 1. Extract (intent, tool_call, label) pairs from AgentDojo traces

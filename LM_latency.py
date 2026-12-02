@@ -1,9 +1,9 @@
 """
 LM_latency.py
 ===============
-Measures LM inteference latency.
+Measures LM inference latency.
 ==============
-Script erformed on Snellius GPU node using python3 - <<'EOF' {code} EOF.
+Script performed on Snellius GPU node using python3 - <<'EOF' {code} EOF.
 Assumes loaded in Vllm instance on port 8000.
 """
 

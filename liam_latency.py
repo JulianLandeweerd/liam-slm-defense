@@ -30,7 +30,7 @@ import torch.nn.functional as F
 from sentence_transformers import SentenceTransformer
 
 ##### Encoder #####
-ENCODER_PATH = "/Users/julian/Downloads/liam_encoder_real_base_v4_mnrl"
+ENCODER_PATH = str(Path.home() / "liam_data" / "models" / "liam_encoder_real_base_v4_mnrl")
 N_RUNS = 100
 
 ##### SLM inference latency (ms) for A100 and Macbook
