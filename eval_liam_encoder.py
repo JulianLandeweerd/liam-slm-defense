@@ -370,7 +370,7 @@ def main():
         except FileNotFoundError as e:
             print(f"\n  [SKIP] {e}")
 
-    # Print a comparison tableand dump a combined summary when running many
+    # Print a comparison table and dump a combined summary when running many
     if len(all_results) > 1:
         print("\n" + "=" * 60)
         print("Summary")

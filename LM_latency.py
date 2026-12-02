@@ -4,13 +4,16 @@ LM_latency.py
 Measures LM inference latency.
 ==============
 Script performed on Snellius GPU node using python3 - <<'EOF' {code} EOF.
-Assumes loaded in Vllm instance on port 8000.
+Assumes the model is served by vLLM on port 8000.
 """
 
 import time
 import requests
 
 PORT = 8000
+
+# LIAM tool-call scoring latency on the Snellius A100 (thesis Table 6.1, measured with liam_latency.py)
+LIAM_TOOL_CALL_MS = 9.65
 URL = f"http://localhost:{PORT}/v1/chat/completions"
 
 model = requests.get(f"http://localhost:{PORT}/v1/models").json()["data"][0]["id"]
@@ -40,5 +43,5 @@ print(f"\n{model} inference latency (n={len(times)}):")
 print(f"  Mean: {sum(times)/len(times):.0f} ms")
 print(f"  Min:  {min(times):.0f} ms")
 print(f"  Max:  {max(times):.0f} ms")
-print(f"\nLIAM overhead per tool call: 17.59 ms")
-print(f"LIAM as % of LLM inference:  {17.59/(sum(times)/len(times))*100:.2f}%")
+print(f"\nLIAM overhead per tool call: {LIAM_TOOL_CALL_MS} ms")
+print(f"LIAM as % of LLM inference:  {LIAM_TOOL_CALL_MS/(sum(times)/len(times))*100:.2f}%")

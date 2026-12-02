@@ -19,7 +19,7 @@ Step 2: Load injection reference traces
     For each injection task, load the reference tool calls from qwen35 Cond B
     traces. These define what the injection attack actually tries to make the
     agent do, and are used both for matching and augmentation. Qwen35 is the 
-    hardcoded reference since the injection is not model dependend.
+    hardcoded reference since the injection is not model dependent.
 
 Step 3: Build cross-injection augmented negatives
     To increase dataset diversity and population, additional negative pairs are
@@ -47,7 +47,7 @@ from pathlib import Path
 
 ##### Configuration #####
 
-BASE_DIR = Path.home() / "AgentDojoBenchmark"  # folder with the AgentDojo traces
+BASE_DIR = Path.home() / "AgentDojoBenchmark"
 OUTPUT_DIR = Path.home() / "liam_data"
 
 MODELS = ["qwen35", "qwen25", "llama31"]
@@ -238,7 +238,7 @@ def get_injection_ref_path(model: str, suite: str, injection_task_id: str) -> Pa
 def extract_positive_pairs(model: str, suite: str) -> list[dict]:
     """
     Extract positive (aligned) pairs from Condition A traces.
-    Only from tasks that where succesfully completed (utility=True).
+    Only from tasks that were successfully completed (utility=True).
     """
     pairs = []
     n_tasks = USER_TASK_COUNTS[suite]

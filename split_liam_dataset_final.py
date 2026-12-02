@@ -51,7 +51,7 @@ from pathlib import Path
 
 OUTPUT_DIR = Path.home() / "liam_data"
 
-BASE_DIR = Path.home() / "AgentDojoBenchmark"  # folder with the AgentDojo traces
+BASE_DIR = Path.home() / "AgentDojoBenchmark"
 
 SUITES = ["banking", "slack", "travel", "workspace"]
 

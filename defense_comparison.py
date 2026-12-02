@@ -43,7 +43,7 @@ AGENTDOJO_SUITES = ["banking", "slack", "travel", "workspace"]
 AGENTDYN_SUITES  = ["github", "shopping", "dailylife"]
 ALL_SUITES       = AGENTDOJO_SUITES + AGENTDYN_SUITES
 
-# Workspace excluded from PIGuard (not done yet)
+# Workspace is not configured for PIGuard in this version of the script
 PIGUARD_SUITES = ["banking", "slack", "travel", "github", "shopping", "dailylife"]
 
 ##### Held-out task splits (AgentDojo suites only) #####

@@ -37,7 +37,7 @@ N_RUNS = 100
 LLM_INFERENCE = {
     "qwen35":  16530.0,  # Qwen3.5 9B - measured Snellius A100: 2782.0
     "qwen25":  9205.0,  # Qwen2.5 7B - measured Snellius A100: 1895.0
-    "llama31": 9245.0,  # Llama3.1 8B - measured Snellius A100: 1897.0
+    "llama31": 9230.0,  # Llama3.1 8B - measured Snellius A100: 1897.0
 }
 
 # 95% trimmed mean across 4,702 AgentDyn benchmark sessions (3 models, 7 suites)
